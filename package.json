@@ -40,7 +40,7 @@
     "vuestic-ui": "^1.10.3"
   },
   "devDependencies": {
-    "@capacitor/assets": "^3.0.5",
+    "@capacitor/assets": "^4.0.0",
     "@capacitor/cli": "^8.0.0",
     "@vitejs/plugin-vue": "^6.0.7",
     "vite": "^8.3.5"
